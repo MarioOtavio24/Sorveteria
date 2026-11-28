@@ -596,10 +596,15 @@ Na versão estendida, atualize o teste antigo que espera uma exceção da fábri
 
 Diagramas originais do projeto (podem precisar de revisão para refletir o CRUD e o decorator dinâmico da versão estendida).
 
-### Diagrama de classes
+### Diagrama de classes com decorator
 
 <img width="1312" height="711" alt="Diagrama de classes original" src="https://github.com/user-attachments/assets/010ecc3a-4ef0-4671-bae9-e6ee36506265" />
 
 ### Diagrama de sequência
 
 <img width="910" height="722" alt="Diagrama de sequência original" src="https://github.com/user-attachments/assets/92710687-417b-4b4a-bb9b-593473cb09f8" />
+
+Diagrama de Classes de Dominio
+
+[Diagrama de classes sorveteria (1).pdf](https://github.com/user-attachments/files/35555732/Diagrama.de.classes.sorveteria.1.pdf)
+
