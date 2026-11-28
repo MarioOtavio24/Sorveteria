@@ -605,6 +605,6 @@ Diagramas originais do projeto (podem precisar de revisão para refletir o CRUD 
 <img width="910" height="722" alt="Diagrama de sequência original" src="https://github.com/user-attachments/assets/92710687-417b-4b4a-bb9b-593473cb09f8" />
 
 Diagrama de Classes de Dominio
+<img width="3980" height="1368" alt="Diagrama de classes sorveteria" src="https://github.com/user-attachments/assets/82f4b610-666d-496b-8173-5425e5fb760f" />
 
-[Diagrama de classes sorveteria (1).pdf](https://github.com/user-attachments/files/35555732/Diagrama.de.classes.sorveteria.1.pdf)
 
