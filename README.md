@@ -598,7 +598,8 @@ Diagramas originais do projeto (podem precisar de revisão para refletir o CRUD 
 
 ### Diagrama de classes com decorator
 
-<img width="1312" height="711" alt="Diagrama de classes original" src="https://github.com/user-attachments/assets/010ecc3a-4ef0-4671-bae9-e6ee36506265" />
+<img width="2920" height="1480" alt="Diagrama sorveteria decorator" src="https://github.com/user-attachments/assets/91d4ace8-2dbd-45d2-81a3-c42b6a309fa3" />
+
 
 ### Diagrama de sequência
 
